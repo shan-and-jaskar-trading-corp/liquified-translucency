@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>liquified translucency™ | shanveer singh</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@1,700..900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-main: #000000;
+            --lens-height: 180px;
+            --font-ui: 'Outfit', sans-serif;
+            --font-elegant: 'Playfair Display', serif;
+        }
+
+        /* Global Lowercase Enforcement */
+        * {
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            text-transform: lowercase; 
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-main);
+            font-family: var(--font-ui);
+            color: white;
+            height: 400vh;
+            overflow-x: hidden;
+        }
+
+        /* Irregular Light Reflection */
+        .irregular-glare {
+            position: fixed;
+            top: -40px;
+            left: 10%;
+            width: 550px;
+            height: 300px;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 80%);
+            filter: blur(55px);
+            transform: rotate(-12deg) skewX(18deg);
+            pointer-events: none;
+            z-index: 101;
+        }
+
+        /* Liquified Translucency™ Zone */
+        .lt-zone {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: var(--lens-height);
+            z-index: 100;
+            backdrop-filter: blur(22px) saturate(180%) brightness(0.75);
+            -webkit-backdrop-filter: blur(22px) saturate(180%) brightness(0.75);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .lt-label {
+            font-weight: 200;
+            letter-spacing: 7px;
+            font-size: 0.65rem;
+            opacity: 0.4;
+        }
+
+        .scroll-container {
+            padding-top: 60vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 120px;
+            padding-bottom: 50vh;
+        }
+
+        .sample-text {
+            font-size: clamp(3.5rem, 10vw, 5rem);
+            font-weight: 900;
+            letter-spacing: -4px;
+            margin: 0;
+            display: flex;
+            align-items: baseline;
+        }
+
+        /* Playfair Display Bold Italic Styling */
+        .elegant-name {
+            font-family: var(--font-elegant);
+            font-style: italic;
+            font-weight: 700; /* Bold Italic */
+            letter-spacing: -1px;
+            padding-left: 18px;
+            color: #ffffff;
+        }
+
+        .sample-button {
+            padding: 20px 55px;
+            background: white;
+            color: black;
+            border-radius: 100px;
+            font-weight: 700;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 0.5px;
+        }
+
+        .sample-pill {
+            padding: 10px 24px;
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .brand-watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            font-weight: 300;
+            font-size: 0.75rem;
+            opacity: 0.2;
+            letter-spacing: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lt-zone">
+        <div class="irregular-glare"></div>
+        <span class="lt-label">liquified translucency™</span>
+    </div>
+
+    <div class="scroll-container">
+        <div class="sample-pill">framework preview</div>
+        
+        <h1 class="sample-text">scroll me</h1>
+        
+        <button class="sample-button">sample button</button>
+        
+        <h1 class="sample-text">
+            hello, <span class="elegant-name">user.</span>
+        </h1>
+        
+        <div style="width: 320px; height: 180px; background: linear-gradient(135deg, #111, #000); border-radius: 30px; border: 1px solid rgba(255,255,255,0.12);"></div>
+        
+        <h1 class="sample-text">refraction</h1>
+        
+        <div class="sample-pill">by: shanveer singh</div>
+    </div>
+
+    <div class="brand-watermark">
+        open-source ui kit v1.0
+    </div>
+
+</body>
+</html>
